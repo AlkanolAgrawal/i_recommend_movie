@@ -1,0 +1,9 @@
+ipykernel
+numpy
+pandas
+nltk
+fasttext
+scikit-learn 
+gradio
+requests
+python-dotenv
