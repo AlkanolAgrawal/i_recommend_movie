@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.env/
+.venv/
+venv/
+ENV/
+
+# Local environment variables file
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Cache
+*.cache/
+
+# Model/data artifacts (already in LFS patterns if large)
+*.log
