@@ -75,8 +75,4 @@ with gr.Blocks(title="Movie Recommender System") as demo:
     recommend_btn.click(fn=_gr_recommend, inputs=movie_input, outputs=[gallery, status_md])
 
 if __name__ == "__main__":
-    # Environment-configurable launch params
-    host = os.getenv("HOST", "127.0.0.1")  # use 0.0.0.0 to expose on LAN
-    port = int(os.getenv("PORT", "7860"))
-    share = os.getenv("GRADIO_SHARE", "false").lower() in {"1", "true", "yes"}
-    demo.launch(server_name=host, server_port=port, share=share)
+    demo.launch(share=True)
