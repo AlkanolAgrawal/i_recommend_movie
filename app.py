@@ -3,6 +3,7 @@ import pickle
 import requests
 import pandas as pd
 import gradio as gr
+
 from dotenv import load_dotenv
 
 load_dotenv()
