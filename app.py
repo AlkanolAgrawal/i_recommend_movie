@@ -75,5 +75,6 @@ with gr.Blocks(title="Movie Recommender System") as demo:
 
     recommend_btn.click(fn=_gr_recommend, inputs=movie_input, outputs=[gallery, status_md])
 
+
 if __name__ == "__main__":
     demo.launch(share=True)
